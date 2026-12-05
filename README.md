@@ -15,7 +15,7 @@
 <br>
 
 ## Problem Solving.
-대규모 입력이 주어지는 문제에서 시간·공간 복잡도를 먼저 계산해 로직을 설계하고, 엣지 케이스와 조건을 빠짐없이 검증한 뒤 구현합니다.
+대규모 입력이 주어지는 문제에서 시간·공간 복잡도를 먼저 계산해 로직을 설계하고, 엣지 케이스와 조건을 빠짐없이 검증한 뒤 구현할 수 있습니다.
 <br>
 
 - <a href="https://solved.ac/zoox2"><img src="http://mazassumnida.wtf/api/mini/generate_badge?boj=zoox2&timestamp={System.currentTimeMillis()}"/></a><br>
