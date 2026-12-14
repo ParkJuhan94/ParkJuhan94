@@ -8,7 +8,7 @@
 <br>
 
 ## Tech Stacks.
-- Java, Spring Boot, JPA, QueryDSL, MySQL
+- Java, Kotlin, Spring Boot, JPA, QueryDSL, MySQL
 - Redis, Redisson, Kafka, Docker, AWS
 - Prometheus, Grafana, k6
 
